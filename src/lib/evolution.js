@@ -215,6 +215,7 @@ export function mensagemNovoLead(lead) {
     `*Nome:* ${lead.nome_completo || '—'}`,
     `*Empresa:* ${lead.empresa || '—'}`,
     `*Segmento:* ${lead.segmento || '—'}`,
+    `*Refeições/dia:* ${lead.porte_diario || '—'}`,
     `*Colaboradores:* ${lead.colaboradores || '—'}`,
     '',
     `*E-mail:* ${lead.email || '—'}`,
